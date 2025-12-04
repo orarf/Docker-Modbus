@@ -1,0 +1,28 @@
+# Build / IDE
+/build/
+/cmake_build_linux_release/
+/ModbusLib/cmake_build_linux_release/
+/*.o
+/*.obj
+/*.exe
+/*.dll
+/*.so
+/*.dylib
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Other
+*.user
